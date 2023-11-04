@@ -1,1 +1,3 @@
-!
+Vandaag kwam de opdrachtgever langs bij ons op locatie. We hebben ons tijdens dit moment geïnformeerd wat de opdracht op dit moment van het project verwachte.
+
+Tijdens de briefing hebben wij geluisterd naar hoe de opdrachtgever de opdracht voor ogen heeft. Wij als team hebben het verhaal van de opdrachtgever samengevat en geverifieert of wij het zelfde beeld hebben bij de opdracht als wat de opdrachtgever heeft. Hierna hebben wij vragen gesteld om meer diepgang over de opdracht op te helderen. Wij hebben hier suggesties gedaan en de oudere ontwerpen besproken wat hier goed in was en wat verbeterd kon worden. Tijdens de briefing hebben we aantekeningen gemaakt zodat we dit later nog eens terug kunnen lezen.
